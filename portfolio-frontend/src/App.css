@@ -1,5 +1,40 @@
-body {
-  background-color: #0f172a;
-  color: #e5e7eb;
+/* frontend/src/App.css */
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #1a1a2e;  /* Dark blue-gray background */
+  color: #eaeaea;            /* Light text */
   font-family: Arial, sans-serif;
 }
+.App-header {
+  text-align: center;
+  padding: 2rem;
+  background-color: #16213e;
+}
+section {
+  padding: 2rem;
+  margin: 0 auto;
+  max-width: 800px;
+}
+h1, h2 {
+  color: #eaeaea;
+}
+button {
+  background-color: #0f3460;
+  color: #eaeaea;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #53354a;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  background-color: #16213e;
+  color: #eaeaea;
+  border: 1px solid #53354a;
+}
+
